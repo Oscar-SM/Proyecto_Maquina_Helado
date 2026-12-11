@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-image: url("./img/fondo.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh
+    
+
+}
+
+h1 {
+    color: #5b3a29;
+    font-size: clamp(28px, 5vw, 44px);
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 0 #fff, 4px 4px 0 #ffc2da;
+    margin: 0px 0 20px;
+}
+
+#maquina {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 18px;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 24px;
+    box-shadow: 0 6px 18px rgba(91, 58, 41, 0.15);
+    /* backdrop-filter: blur(4px); */
+}
+
+#maquina button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 999px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+#maquina button:first-child {
+    padding: 6px;
+    background: #fff;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+}
+#maquina button:first-child img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#cinta-transportadora {
+    position: relative;
+    width: min(630px, 95vw);
+    aspect-ratio: 630 / 400;
+    margin: 20px auto 0;
+}
+
+#helado {
+    position: absolute;
+    left: 49%;
+    bottom: 59%;
+    width: 5%;
+}
+
+#chocolate { background: #7b4a2e; color: #fff; }
+#vainilla  { background: #ffe8a3; color: #6b4e16; }
+#fresa     { background: #ff8fb8; color: #fff; }
+
+#maquina button:disabled {
+    background: #d9d9d9;
+    color: #9a9a9a;
+    cursor: not-allowed;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.1);
+}
+
+img {
+  transition: transform 1s ease;
+}
+
+#mano{
+    position: absolute;
+    left: 95%;
+    top: 80%;
+}
+#ma{
+    width: 30px;
+}
+
+#aviso-helado {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translate(-50%, -150%);
+    max-width: 90vw;
+    padding: 14px 22px;
+    background: #fff;
+    color: #5b3a29;
+    border-left: 8px solid #ff6b9a;
+    border-radius: 14px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+    font-weight: bold;
+    z-index: 1000;
+    transition: transform 0.35s ease;
+}
+#aviso-helado.visible {
+    transform: translate(-50%, 0);
+}
